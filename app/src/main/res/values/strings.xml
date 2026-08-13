@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Anthony R. - Temperature Conversion</string>
+    <string name="title_text">Temperature Converter</string>
+    <string name="hint_temp">Enter temperature</string>
+    <string name="f_to_c">Fahrenheit to Celsius</string>
+    <string name="c_to_f">Celsius to Fahrenheit</string>
+    <string name="btn_convert">Convert</string>
+    <string name="result_prefix">Result: </string>
+    <string name="out_of_range_f">Fahrenheit must be between -100 and 250</string>
+    <string name="out_of_range_c">Celsius must be between -75 and 125</string>
+    <string name="invalid_input">Please enter a valid number</string>
+    <string name="thermometer_desc">Thermometer Image</string>
+
+    <!-- Legacy strings to satisfy build dependencies -->
+    <string name="next">Next</string>
+    <string name="lorem_ipsum">Lorem Ipsum</string>
+    <string name="previous">Previous</string>
+    <string name="action_settings">Settings</string>
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+</resources>
